@@ -17,13 +17,13 @@ export const wedding = {
   // ---------- Date & time ----------
   // Used by the live countdown. Format: YYYY-MM-DDTHH:MM:SS+timezone
   // Egypt = +02:00, Kuwait/Saudi = +03:00, UAE = +04:00
-  dateTimeISO: '2027-01-05T19:00:00+02:00',
+  dateTimeISO: '2027-01-06T19:00:00+02:00',
   year: '2027',
 
   // How the date is written on the invitation
-  dateAr: 'الخميس، ٥ يناير ٢٠٢٧',
+  dateAr: 'الأربعاء، ٦ يناير ٢٠٢٧',
   timeAr: 'الساعة ٧:٠٠ مساءً',
-  dateEn: 'Thursday, January 5, 2027',
+  dateEn: 'Wednesday, January 6, 2027',
   timeEn: '7:00 PM',
 
   // ---------- Venue ----------

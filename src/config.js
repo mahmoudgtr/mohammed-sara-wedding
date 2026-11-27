@@ -5,7 +5,7 @@
 
 export const wedding = {
   // ---------- Couple names ----------
-  groomAr: 'مُحَمَّدٖ',
+  groomAr: 'مُحَمَّد',
   brideAr: 'سَارَّةُ',
   groomEn: 'Mohammed',
   brideEn: 'Sara',
@@ -17,13 +17,13 @@ export const wedding = {
   // ---------- Date & time ----------
   // Used by the live countdown. Format: YYYY-MM-DDTHH:MM:SS+timezone
   // Egypt = +02:00, Kuwait/Saudi = +03:00, UAE = +04:00
-  dateTimeISO: '2027-01-06T19:00:00+02:00',
+  dateTimeISO: '2027-01-07T19:00:00+02:00',
   year: '2027',
 
   // How the date is written on the invitation
-  dateAr: 'الأربعاء، ٦ يناير ٢٠٢٧',
+  dateAr: 'الخميس، ٧ يناير ٢٠٢٧',
   timeAr: 'الساعة ٧:٠٠ مساءً',
-  dateEn: 'Wednesday, January 6, 2027',
+  dateEn: 'Thursday, January 7, 2027',
   timeEn: '7:00 PM',
 
   // ---------- Venue ----------
